@@ -1,0 +1,23 @@
+{
+  "name": "6.2-developer-card",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashley-Blu/6.2-developer-card.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ashley-Blu/6.2-developer-card/issues"
+  },
+  "homepage": "https://github.com/Ashley-Blu/6.2-developer-card#readme",
+  "description": "",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
